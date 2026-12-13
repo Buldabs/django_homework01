@@ -1,0 +1,1 @@
+from project_blog_01.config.settings import *
